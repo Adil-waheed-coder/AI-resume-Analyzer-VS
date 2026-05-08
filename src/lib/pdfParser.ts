@@ -28,6 +28,7 @@ export const extractFirstPageAsImage = async (file: File): Promise<Blob | null> 
         if (!context) return null;
         canvas.height = viewport.height;
         canvas.width = viewport.width;
+        // @ts-ignore
         await page.render({ canvasContext: context, viewport }).promise;
         return new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', 0.9));
     } catch (e) {
