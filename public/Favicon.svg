@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="resume-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="96" height="96" rx="20" fill="url(#resume-grad)" />
+  
+  <!-- Document -->
+  <path d="M28 20C25.7909 20 24 21.7909 24 24V72C24 74.2091 25.7909 76 28 76H68C70.2091 76 72 74.2091 72 74V36L56 20H28Z" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Fold -->
+  <path d="M72 36H56V20L72 36Z" fill="#E2E8F0"/>
+  
+  <!-- Lines -->
+  <rect x="34" y="44" width="24" height="4" rx="2" fill="#94A3B8"/>
+  <rect x="34" y="54" width="16" height="4" rx="2" fill="#94A3B8"/>
+  <rect x="34" y="64" width="20" height="4" rx="2" fill="#94A3B8"/>
+  
+  <!-- Magnifying Glass -->
+  <circle cx="56" cy="48" r="10" fill="none" stroke="#F59E0B" stroke-width="4"/>
+  <line x1="63" y1="55" x2="72" y2="64" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+  
+  <!-- Sparkles for AI -->
+  <path d="M70 20L71 25L76 26L71 27L70 32L69 27L64 26L69 25Z" fill="#FBBF24"/>
+</svg>
