@@ -142,7 +142,7 @@ const GSAPScanningCore = () => {
 
         {/* 4. Orbiting Insight Cards */}
         <div 
-          ref={el => insightsRef.current[0] = el}
+          ref={el => { insightsRef.current[0] = el; }}
           className="absolute top-[12%] left-[-10%] bg-white px-4 py-3 rounded-xl shadow-lg border border-slate-100 flex items-center gap-3 z-30"
         >
           <div className="w-2.5 h-2.5 rounded-full bg-green-500"></div>
@@ -150,7 +150,7 @@ const GSAPScanningCore = () => {
         </div>
 
         <div 
-          ref={el => insightsRef.current[1] = el}
+          ref={el => { insightsRef.current[1] = el; }}
           className="absolute top-[48%] right-[-15%] bg-white px-4 py-3 rounded-xl shadow-lg border border-slate-100 flex items-center gap-3 z-30"
         >
           <div className="w-2.5 h-2.5 rounded-full bg-orange-500"></div>
@@ -158,7 +158,7 @@ const GSAPScanningCore = () => {
         </div>
 
         <div 
-          ref={el => insightsRef.current[2] = el}
+          ref={el => { insightsRef.current[2] = el; }}
           className="absolute bottom-[15%] left-[-5%] bg-white px-4 py-3 rounded-xl shadow-lg border border-slate-100 flex items-center gap-3 z-30"
         >
           <div className="w-2.5 h-2.5 rounded-full bg-blue-500"></div>
